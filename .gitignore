@@ -7,3 +7,6 @@ uploads/*
 *.log
 .DS_Store
 coverage/
+.env
+.env.local
+.env.*.local
